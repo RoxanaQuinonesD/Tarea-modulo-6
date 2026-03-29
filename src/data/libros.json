@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Niña: el dolor de crecer",
+    "autor": "Rox Queen",
+    "año_de_lanzamiento": 2025,
+    "editorial": "Independiente",
+    "precio": 19990,
+    "stock": 10,
+    "categoria": "Autobiográfico",
+    "sinopsis": "Relato íntimo y profundo sobre el crecimiento personal, las heridas de la infancia y el proceso de sanación emocional.",
+    "imagen_portada": "/public/covers/1nina.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Sombras del silencio",
+    "autor": "Valentina Ríos",
+    "año_de_lanzamiento": 2021,
+    "editorial": "Editorial Andina",
+    "precio": 14990,
+    "stock": 8,
+    "categoria": "Ciencia Ficción",
+    "sinopsis": "Una historia de secretos familiares que salen a la luz tras años de silencio.",
+    "imagen_portada": "/public/covers/2sombrasdelsilencio.png"
+  },
+  {
+    "id": 3,
+    "nombre": "El código interior",
+    "autor": "Marco Díaz",
+    "año_de_lanzamiento": 2020,
+    "editorial": "TechBooks",
+    "precio": 22990,
+    "stock": 12,
+    "categoria": "Educativo",
+    "sinopsis": "Guía práctica para comprender la lógica del pensamiento y el desarrollo personal.",
+    "imagen_portada": "/public/covers/3codigoweb.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Latidos del alma",
+    "autor": "Camila Torres",
+    "año_de_lanzamiento": 2022,
+    "editorial": "Editorial Sur",
+    "precio": 17990,
+    "stock": 6,
+    "categoria": "Autobiográfico",
+    "sinopsis": "Un viaje emocional que recorre el amor, la pérdida y el renacer.",
+    "imagen_portada": "/public/covers/4latidos.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Mentes brillantes",
+    "autor": "Sebastián Fuentes",
+    "año_de_lanzamiento": 2019,
+    "editorial": "EducaPlus",
+    "precio": 19990,
+    "stock": 9,
+    "categoria": "Educativo",
+    "sinopsis": "Estrategias para potenciar el aprendizaje y desarrollar habilidades cognitivas.",
+    "imagen_portada": "/public/covers/5mentes.png"
+  },
+  {
+    "id": 6,
+    "nombre": "El último suspiro",
+    "autor": "Daniela Vega",
+    "año_de_lanzamiento": 2023,
+    "editorial": "Ficción Total",
+    "precio": 15990,
+    "stock": 7,
+    "categoria": "Ciencia Ficción",
+    "sinopsis": "Un thriller psicológico donde nada es lo que parece.",
+    "imagen_portada": "/public/covers/6suspiro.png"
+  }
+]
